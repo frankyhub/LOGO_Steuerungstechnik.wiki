@@ -1,5 +1,4 @@
 
-## Sicherheitsbestimmungen 
 Bei der Erstellung von Steuerungen müssen die Regeln für Steuerungstechnik nach VDE 0113 eingehalten werden. Zustände die Personen oder Maschinen gefährden sind zwingend zu vermieden. Nach einem Ausfall der Netzspannung dürfen Maschinen nicht selbsttätig wieder anlaufen.
 Zusätzlich ist auf Drahtbruchsicherheit und Erdschlusssicherheit zu achten. Zum Ausschalten von Steuerungsfunktionen werden Öffner eingesetzt. Die Steuerung erwartet als Ausschaltbefehl dann ein 0-Signal. Ein Drahtbruch wird in diesem Fall von der Steuerung wie ein Ausschaltbefehl interpretiert.
 Zum Einschalten werden Schließer verwendet. Die Steuerung erwartet zum Einschalten ein 1-Signal. Bei einem Erdschluss liegt ein 0-Signal an der Steuerung an. Bei einem Erdschluss führt das Eintasten zum Auslösen der Überstromschutz-einrichtung. Die Steuerung kann nicht eingeschalten werden.
