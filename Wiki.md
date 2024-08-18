@@ -17,7 +17,7 @@ Eine Steuerung kann nicht erkennen, ob ein Schließer oder ein Öffner am Eingan
 
 
 ## Haftungsausschluss:
-Jeder Anwender ist für den sachgemäßen Betrieb seines LOGO!-Systems selbst verantwortlich. Die folgenden Programmvorschläge entheben nicht der Verpflichtung zu sicherem Umgang bei Anwendung, Installation, Betrieb und Wartung. Durch die Nutzung der folgenden Programm-Beispiele erkennst du an, dass das der Autor unter keinen Umständen für möglicherweise infolge der Nutzung auftretende Sach- und/oder Personenschäden haftbar gemacht werden können.
+Jeder Anwender ist für den sachgemäßen Betrieb seines LOGO!-Systems selbst verantwortlich. Die folgenden Programmvorschläge entheben nicht der Verpflichtung zu sicherem Umgang bei Anwendung, Installation, Betrieb und Wartung. Durch die Nutzung der Programm-Beispiele erkennst du an, dass das der Autor unter keinen Umständen für möglicherweise infolge der Nutzung auftretende Sach- und/oder Personenschäden haftbar gemacht werden können.
 
 Für den sicheren Betrieb von Projekten und Lösungen ist es erforderlich, geeignete Schutzmaßnahmen nach VDE, IEC und DIN zu ergreifen und jede Komponente in ein ganzheitliches Schutz-Konzept zu integrieren, das dem aktuellen Stand der Technik entspricht. Dabei sind alle eingesetzten Produkte von allen Herstellern zu berücksichtigen.
 
